@@ -1,0 +1,38 @@
+# Python environments and caches
+/.venv/
+/venv/
+/env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor settings and local environment variables
+/.idea/
+/.vscode/
+.env
+.env.*
+!.env.example
+Thumbs.db
+.DS_Store
+
+# Generated datasets, models, and search results
+/nba_dataset.csv
+/nba_dataset_clean.csv
+/nba_dataset_2026.csv
+/best_all_nba_pipeline.pkl
+/best_rookie_pipeline.pkl
+/randomized_search_results_*.csv
+
+# Prediction exports
+/predictions*.json
+/bum.json
+/hejo.json
+/kej.json
+/shwgfewbf.json
+/Lipinski_Mikolaj.json
+
+# Local submission copy and archive
+/Lipinski_Mikolaj/
+/Lipinski_Mikolaj.zip
